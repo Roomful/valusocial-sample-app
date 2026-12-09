@@ -7,7 +7,7 @@ export default function Main() {
 
     useEffect(() => {
         setName('Stan')
-        console.log('Hello World ', name);
+        console.log('Hello World ', 'Stan');
     }, []);
 
     return (
