@@ -67,7 +67,7 @@ export function Console() {
       return;
     }
 
-    let version = parseInt(apiVersion, 10);
+    const version = parseInt(apiVersion, 10);
 
     const createApiPointer = async () => {
       try {
@@ -87,7 +87,7 @@ export function Console() {
 
     // Call the async function
     createApiPointer();
-  }, [apiName, apiVersion]);
+  }, [apiName, apiVersion, valuApi]);
 
 
   useEffect(() => {
@@ -193,7 +193,7 @@ function greet(name) {
 
 
             } else {
-              let funcParams: Record<string, string | null> = {};
+              const funcParams: Record<string, string | null> = {};
               for (let i = 0; i < args.length; i += 2) {
                 let key = args[i];
                 if (key.startsWith('-')) {
